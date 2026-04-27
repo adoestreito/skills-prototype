@@ -9,10 +9,10 @@ metadata:
 
 Monitor https://blog.adoestreito.com/ by doing:
 ``` curl https://blog.adoestreito.com/posts.json | tail ```
-Compare the output with the file: /references/posts.json
+Compare the output with the file: .agents/skills/blog-to-linkedin/references/posts.json
 
-If there is a new post, update /references/posts.json
+If there is a new post, update ./references/posts.json
 
-Now, with the latest post, craft a linkeding post. The post should not be too marketing/sales type but a professional and well written translation of the original post. You can create two versions: the normal one and one that may go viral.
+Now, with the latest post, craft a linkedin post. The post should not be too marketing/sales type but a professional and well written translation of the original post. You can create two versions: the normal one and one that may go viral.
 
-Store both versions in the ./Linkedin Posts folder
+Store both versions as individual .md files in the .agents/skills/blog-to-linkedin/Linkedin-Posts directory.
